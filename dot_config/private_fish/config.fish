@@ -51,7 +51,7 @@ set --export PATH $BUN_INSTALL/bin $PATH
 alias ga="git add"
 alias gaa="git add -A"
 alias gb="git branch"
-alias gbd="git branch -d"
+alias gbd="git branch -D"
 alias gcl="git clone"
 alias gco="git checkout"
 alias gcob="git checkout -b"
