@@ -23,7 +23,7 @@
       "source": "git:github.com/DietrichGebert/ponytail"
     },
     "https://github.com/davebcn87/pi-autoresearch",
-    "npm:@justjoshn/pi-pstack-v2"
+    "git:github.com/michael-denyer/pstack-claude"
   ],
   "quietStartup": true,
   "terminal": {
@@ -32,10 +32,10 @@
   },
   "theme": "system/system",
   "treeFilterMode": "default",
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.10.0",
   "pendantBackgroundTerminals": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"https://github.com/davebcn87/pi-autoresearch\",\"scope\":\"user\"}": "1.9.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"https://github.com/davebcn87/pi-autoresearch\",\"scope\":\"user\"}": "2.4.0"
   }
 }
