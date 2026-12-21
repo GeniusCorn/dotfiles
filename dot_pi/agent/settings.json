@@ -23,7 +23,7 @@
       "source": "git:github.com/DietrichGebert/ponytail"
     },
     "https://github.com/davebcn87/pi-autoresearch",
-    "git:github.com/michael-denyer/pstack-claude"
+    "npm:@justjoshn/pi-pstack-v2"
   ],
   "quietStartup": true,
   "terminal": {
