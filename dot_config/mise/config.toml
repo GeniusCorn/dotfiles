@@ -7,7 +7,6 @@ npm = "latest"
 pnpm = "latest"
 bun = "latest"
 
-"npm:@github/copilot" = "latest"
 "npm:@getpaseo/cli" = "latest"
 
 # tools
@@ -21,7 +20,6 @@ fzf = "latest"
 gh = "latest"
 glab = "latest"
 jq = "latest"
-opencode = "latest"
 pi = "latest"
 python = "latest"
 rg = "latest"
