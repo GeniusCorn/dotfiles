@@ -127,7 +127,6 @@ function clonep
   cd $dir
   git clone $repo_url
   cd $project_name
-  code .
 end
 
 function clonef
@@ -138,7 +137,6 @@ function clonef
   cd $dir
   git clone $repo_url
   cd $project_name
-  code .
 end
 
 function update-all
